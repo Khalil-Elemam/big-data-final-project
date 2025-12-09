@@ -1,0 +1,12 @@
+pandas
+numpy
+minio
+pyarrow
+hdfs
+matplotlib
+seaborn
+python-dotenv
+notebook
+ipykernel
+scikit-learn
+streamlit

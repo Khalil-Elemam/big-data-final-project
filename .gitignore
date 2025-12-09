@@ -1,0 +1,27 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# Data (Generated)
+data/
+
+# IDEs
+.vscode/
+.idea/
+
+# Binaries
+*.log
